@@ -1,0 +1,1 @@
+ENV NEOFORGE_INSTALLER=/data/neoforge-21.1.229-installer-fat.jar

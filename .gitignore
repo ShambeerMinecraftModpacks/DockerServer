@@ -1,0 +1,10 @@
+/pack/
+pack
+pack/
+
+/mcpack/
+mcpack
+mcpack/
+
+*.tar
+*.jar

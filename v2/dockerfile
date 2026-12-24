@@ -1,0 +1,6 @@
+FROM eclipse-temurin:21-jre
+COPY ./pack/ /server/
+WORKDIR /server
+RUN sed -i 's/\r$//' /server/run.sh /server/user_jvm_args.txt /server/server.properties /server/eula.txt && chmod +x /server/run.sh
+EXPOSE 25565
+ENTRYPOINT ["bash", "/server/run.sh", "nogui"]
